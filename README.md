@@ -1,43 +1,94 @@
-### 🚀 Olá, eu sou a Jessica
+# 👩‍💻 Olá, eu sou a Jessica
 
-Bem-vindos ao meu perfil! Aqui estou documentando minha evolução, exercícios e projetos práticos desenvolvidos na transição de carreira para a área de tecnologia.
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**
+⚙️ **Automação | Desenvolvimento | Dados | Inteligência Artificial**
 
----
+Estou construindo minha trajetória em tecnologia por meio de estudos e projetos práticos, com foco em transformar processos e dados em soluções funcionais.
 
-#### 🧑‍🚀 Sobre Mim
+Atualmente desenvolvo projetos envolvendo **desenvolvimento web, automação de fluxos, integração e organização de dados**, utilizando tecnologias como **Python, SQL, Google Apps Script, HTML, CSS, JavaScript, Git e GitHub**.
 
-Atualmente estou cursando graduação em **Análise e Desenvolvimento de Sistemas (ADS)**, no período noturno, e foquei meus esforços em uma transição de carreira consistente para a área de tecnologia. Concluí recentemente o curso **Eu Progr{amo} | Análise de Dados** pela **PrograMaria**, com 20 horas de imersão prática em Python, SQL e visualização de dados. O Meu objetivo é construir uma base sólida em programação, lógica e análise de dados, direcionando essas competências para atuar estrategicamente em **Cybersecurity e Perícia Computacional Forense**.
-
-
----
-
-#### 📊 Conteúdo dos meus repositórios
-
-- **Análise de Dados com Python:** uso da biblioteca `pandas` para manipulação de dados, aplicação de filtros estruturados e extração de estatísticas descritivas.
-- **Lógica de Programação:** exercícios práticos para fixação de conceitos fundamentais.
-- **SQL com DBeaver:** criação de banco de dados SQLite com tabelas relacionais para análise de dados socioeconômicos de municípios brasileiros.
-- **Visualização de Dados:** gráficos com Matplotlib, Seaborn e Plotly para análise exploratória de dados.
-- **Regressão Linear:** modelagem de dados salariais com Scikit-learn, aplicando feature engineering e divisão treino/teste.
+🌐 **Portfólio:** [jesscosta137.github.io](https://jesscosta137.github.io/)
 
 ---
 
-#### 🛠️ Tecnologias Utilizadas
+## 🚀 Projetos em destaque
 
-`Python 3` `Pandas` `SQL / SQLite` `DBeaver` `Scikit-learn` `Matplotlib / Seaborn / Plotly` `Google Colab & Jupyter Notebooks`
+### 🏢 Mundo Apto — Landing Page & Infraestrutura de Leads
+
+Projeto envolvendo desenvolvimento de landing page e estrutura de captação e organização de leads.
+
+* Landing page responsiva
+* Captura de leads
+* Google Apps Script
+* Integração com Google Sheets
+* Automação de fluxo de dados
+* Dashboards e KPIs
+* Rastreamento por parâmetros de URL
+
+🔗 [Acessar projeto](https://mundoapto-voluntariosdapatria.netlify.app/)
+
+### 🏙️ Edifício Bela — Landing Page & Dados
+
+**Status: Em desenvolvimento**
+
+Projeto de landing page institucional com adaptação da infraestrutura de captura de leads e estruturação de base de dados dedicada ao empreendimento.
+
+### 📊 Projetos de Dados
+
+Projetos acadêmicos e pessoais envolvendo:
+
+* Python e pandas
+* SQL e SQLite
+* DBeaver
+* Análise exploratória de dados
+* Modelagem estatística
+* Jupyter/Google Colab
 
 ---
 
-#### 📌 Projetos
+## 🛠️ Tecnologias e ferramentas
 
-- **[programaria-python](https://github.com/JessCosta137/programaria-python)** — Exercícios e projetos desenvolvidos durante o curso Eu Progr{amo} da PrograMaria.
-- **[regressao-linear](https://github.com/JessCosta137/regressao-linear)** — Projeto de regressão linear com Python.
-- **[Dashboard - Análise de Diversidade (Base 2022)](https://datastudio.google.com/reporting/f3897bb9-0cd3-4f42-bf5c-932517a3e165)** — Visualização de dados (Looker Studio) a partir de uma base de pesquisa de 2022, com cruzamentos de gênero, etnia, escolaridade, senioridade e salário no setor de tecnologia, incluindo um mapa de calor com a concentração geográfica de respondentes no Brasil.
+**Desenvolvimento Web**
+HTML5 • CSS3 • JavaScript
 
+**Programação e Dados**
+Python • SQL • SQLite • pandas
+
+**Automação e Integrações**
+Google Apps Script • Webhooks • Google Sheets
+
+**Versionamento**
+Git • GitHub
+
+**BI e Analytics**
+Excel • Google Sheets • Looker Studio • Dashboards
+
+**IA e Segurança**
+Inteligência Artificial Generativa • Fundamentos de Cibersegurança
 
 ---
 
-#### 📫 Vamos nos conectar
+## 🎓 Formação e certificações
 
-[LinkedIn](https://www.linkedin.com/in/jessica-c-169a1934b/)
+* **Análise e Desenvolvimento de Sistemas (ADS)** — Universidade São Judas Tadeu — cursando
+* **Google Cybersecurity Certificate — Foundations of Cybersecurity**
+* **PrograMaria — Eu Progr{amo}: Análise de Dados**
+* Trilhas e bootcamps em **Generative AI, Dados e Cybersecurity**
 
-Sinta-se à vontade para explorar os códigos, dar feedbacks ou se conectar comigo!
+---
+
+## 🎯 Áreas de interesse
+
+Tenho interesse em oportunidades de **Estágio e início de carreira em Tecnologia**, especialmente nas áreas de:
+
+`Automação` • `Desenvolvimento` • `Dados` • `Inteligência Artificial`
+
+Também mantenho interesse em **Cibersegurança e Perícia Computacional Forense** como áreas de desenvolvimento profissional.
+
+---
+
+## 🔗 Vamos conectar?
+
+🌐 [Portfólio](https://jesscosta137.github.io/)
+💼 [LinkedIn](https://linkedin.com/in/jessica-c-169a1934b)
+
