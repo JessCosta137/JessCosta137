@@ -1,9 +1,9 @@
 # 👩‍💻 Olá, eu sou a Jessica
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**  
 ⚙️ **Automação | Desenvolvimento | Dados | Inteligência Artificial**
 
-Estou construindo minha trajetória em tecnologia por meio de estudos e projetos práticos, com foco em transformar processos e dados em soluções funcionais.
+Desenvolvo minha trajetória em tecnologia por meio de projetos práticos e formação contínua, com foco em transformar processos e dados em soluções funcionais.
 
 Atualmente desenvolvo projetos envolvendo **desenvolvimento web, automação de fluxos, integração e organização de dados**, utilizando tecnologias como **Python, SQL, Google Apps Script, HTML, CSS, JavaScript, Git e GitHub**.
 
@@ -15,15 +15,15 @@ Atualmente desenvolvo projetos envolvendo **desenvolvimento web, automação de 
 
 ### 🏢 Mundo Apto — Landing Page & Infraestrutura de Leads
 
-Projeto envolvendo desenvolvimento de landing page e estrutura de captação e organização de leads.
+Projeto envolvendo desenvolvimento de landing page e estrutura de captação, organização e acompanhamento de leads.
 
-* Landing page responsiva
-* Captura de leads
-* Google Apps Script
-* Integração com Google Sheets
-* Automação de fluxo de dados
-* Dashboards e KPIs
-* Rastreamento por parâmetros de URL
+- Landing page responsiva
+- Captura de leads
+- Google Apps Script
+- Integração com Google Sheets
+- Automação de fluxo de dados
+- Dashboards e KPIs
+- Rastreamento por parâmetros de URL
 
 🔗 [Acessar projeto](https://mundoapto-voluntariosdapatria.netlify.app/)
 
@@ -37,49 +37,49 @@ Projeto de landing page institucional com adaptação da infraestrutura de captu
 
 Projetos acadêmicos e pessoais envolvendo:
 
-* Python e pandas
-* SQL e SQLite
-* DBeaver
-* Análise exploratória de dados
-* Modelagem estatística
-* Jupyter/Google Colab
+- Python e pandas
+- SQL e SQLite
+- DBeaver
+- Análise exploratória de dados
+- Modelagem estatística
+- Jupyter / Google Colab
 
 ---
 
 ## 🛠️ Tecnologias e ferramentas
 
-**Desenvolvimento Web**
+**Desenvolvimento Web**  
 HTML5 • CSS3 • JavaScript
 
-**Programação e Dados**
+**Programação e Dados**  
 Python • SQL • SQLite • pandas
 
-**Automação e Integrações**
+**Automação e Integrações**  
 Google Apps Script • Webhooks • Google Sheets
 
-**Versionamento**
+**Versionamento**  
 Git • GitHub
 
-**BI e Analytics**
+**BI e Analytics**  
 Excel • Google Sheets • Looker Studio • Dashboards
 
-**IA e Segurança**
+**IA e Segurança**  
 Inteligência Artificial Generativa • Fundamentos de Cibersegurança
 
 ---
 
 ## 🎓 Formação e certificações
 
-* **Análise e Desenvolvimento de Sistemas (ADS)** — Universidade São Judas Tadeu — cursando
-* **Google Cybersecurity Certificate — Foundations of Cybersecurity**
-* **PrograMaria — Eu Progr{amo}: Análise de Dados**
-* Trilhas e bootcamps em **Generative AI, Dados e Cybersecurity**
+- **Análise e Desenvolvimento de Sistemas (ADS)** — Universidade São Judas Tadeu — cursando
+- **Google Cybersecurity Certificate — Foundations of Cybersecurity**
+- **PrograMaria — Eu Progr{amo}: Análise de Dados**
+- Trilhas e bootcamps em **Generative AI, Dados e Cybersecurity**
 
 ---
 
-## 🎯 Áreas de interesse
+## 🎯 Áreas de atuação e interesse
 
-Tenho interesse em oportunidades de **Estágio e início de carreira em Tecnologia**, especialmente nas áreas de:
+Busco **oportunidades profissionais em Tecnologia**, especialmente nas áreas de:
 
 `Automação` • `Desenvolvimento` • `Dados` • `Inteligência Artificial`
 
@@ -89,6 +89,5 @@ Também mantenho interesse em **Cibersegurança e Perícia Computacional Forense
 
 ## 🔗 Vamos conectar?
 
-🌐 [Portfólio](https://jesscosta137.github.io/)
+🌐 [Portfólio](https://jesscosta137.github.io/)  
 💼 [LinkedIn](https://linkedin.com/in/jessica-c-169a1934b)
-
