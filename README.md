@@ -7,7 +7,7 @@ Desenvolvo minha trajetória em tecnologia por meio de projetos práticos e form
 
 Atualmente desenvolvo projetos envolvendo **desenvolvimento web, automação de fluxos, integração e organização de dados**, utilizando tecnologias como **Python, SQL, Google Apps Script, HTML, CSS, JavaScript, Git e GitHub**.
 
-🌐 **Portfólio:** [jesscosta137.github.io](https://jesscosta137.github.io/)
+🌐 **Portfólio:** [jc-solucoes-digitais.github.io](https://jc-solucoes-digitais.github.io/)
 
 ---
 
