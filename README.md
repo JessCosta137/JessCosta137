@@ -27,12 +27,6 @@ Projeto envolvendo desenvolvimento de landing page e estrutura de captação, or
 
 🔗 [Acessar projeto](https://mundoapto-voluntariosdapatria.netlify.app/)
 
-### 🏙️ Edifício Bela — Landing Page & Dados
-
-**Status: Em desenvolvimento**
-
-Projeto de landing page institucional com adaptação da infraestrutura de captura de leads e estruturação de base de dados dedicada ao empreendimento.
-
 ### 📊 Projetos de Dados
 
 Projetos acadêmicos e pessoais envolvendo:
@@ -58,36 +52,3 @@ Python • SQL • SQLite • pandas
 Google Apps Script • Webhooks • Google Sheets
 
 **Versionamento**  
-Git • GitHub
-
-**BI e Analytics**  
-Excel • Google Sheets • Looker Studio • Dashboards
-
-**IA e Segurança**  
-Inteligência Artificial Generativa • Fundamentos de Cibersegurança
-
----
-
-## 🎓 Formação e certificações
-
-- **Análise e Desenvolvimento de Sistemas (ADS)** — Universidade São Judas Tadeu — cursando
-- **Google Cybersecurity Certificate — Foundations of Cybersecurity**
-- **PrograMaria — Eu Progr{amo}: Análise de Dados**
-- Trilhas e bootcamps em **Generative AI, Dados e Cybersecurity**
-
----
-
-## 🎯 Áreas de atuação e interesse
-
-Busco **oportunidades profissionais em Tecnologia**, especialmente nas áreas de:
-
-`Automação` • `Desenvolvimento` • `Dados` • `Inteligência Artificial`
-
-Também mantenho interesse em **Cibersegurança e Perícia Computacional Forense** como áreas de desenvolvimento profissional.
-
----
-
-## 🔗 Vamos conectar?
-
-🌐 [Portfólio](https://jc-solucoes-digitais.github.io/)
-💼 [LinkedIn](https://linkedin.com/in/jessica-c-169a1934b)
