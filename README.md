@@ -5,7 +5,7 @@
 
 Desenvolvo minha trajetória em tecnologia por meio de projetos práticos e formação contínua, com foco em transformar processos e dados em soluções funcionais.
 
-Atualmente desenvolvo projetos envolvendo **desenvolvimento web, automação de fluxos, integração e organização de dados**, utilizando tecnologias como **Python, SQL, Google Apps Script, HTML, CSS, JavaScript, Git e GitHub**.
+Meus projetos envolvem **desenvolvimento web, automação de fluxos, integração e organização de dados**, com tecnologias como **Python, SQL, Google Apps Script, HTML, CSS, JavaScript, Git e GitHub**.
 
 🌐 **Portfólio:** [jc-solucoes-digitais.github.io](https://jc-solucoes-digitais.github.io/)
 
