@@ -15,28 +15,31 @@ Meus projetos envolvem **desenvolvimento web, automação de fluxos, integraçã
 
 ### 🏢 Mundo Apto — Landing Page & Infraestrutura de Leads
 
-Projeto envolvendo desenvolvimento de landing page e estrutura de captação, organização e acompanhamento de leads.
-
-- Landing page responsiva
-- Captura de leads
-- Google Apps Script
-- Integração com Google Sheets
-- Automação de fluxo de dados
-- Dashboards e KPIs
-- Rastreamento por parâmetros de URL
+Landing page com captura de leads integrada a Google Sheets via Apps Script, dashboards, KPIs e rastreamento de parceiros por parâmetros de URL.
 
 🔗 [Acessar projeto](https://mundoapto-voluntariosdapatria.netlify.app/)
 
+### 🏛️ PatrimonyGO — experiência cultural interativa
+
+Projeto universitário colaborativo. Participo da equipe de Tecnologia, com atuação na integração do MVP, na galeria, na revisão dos textos, na publicação e nos testes.
+
+🔗 [Abrir projeto](https://patrimony-go-oficial.github.io/) · [Equipe e créditos](https://github.com/PATRIMONY-GO-oficial/patrimony-go-oficial.github.io#cr%C3%A9ditos)
+
+### 📈 Laboratório de ETL e Power BI
+
+Projeto documentado com transformação de dados em SSIS, carga no SQL Server e visualização de indicadores no Power BI.
+
+🔗 [Ver repositório](https://github.com/JessCosta137/laboratorio-etl-leads-jc)
+
+### 🦊 Adalip — agente de IA da JC
+
+Desenvolvi a identidade e a página de apresentação da Adalip, agente de IA exclusiva da JC Soluções Digitais, representada por uma raposa. O nome homenageia Ada Lovelace.
+
+🔗 [Conhecer a Adalip](https://jc-solucoes-digitais.github.io/adalip.html)
+
 ### 📊 Projetos de Dados
 
-Projetos acadêmicos e pessoais envolvendo:
-
-- Python e pandas
-- SQL e SQLite
-- DBeaver
-- Análise exploratória de dados
-- Modelagem estatística
-- Jupyter / Google Colab
+Projetos acadêmicos e pessoais com Python, pandas, SQL, SQLite, análise exploratória e modelagem estatística.
 
 ---
 
@@ -51,4 +54,8 @@ Python • SQL • SQLite • pandas
 **Automação e Integrações**  
 Google Apps Script • Webhooks • Google Sheets
 
+**ETL e BI**  
+SSIS • SQL Server • Power BI
+
 **Versionamento**  
+Git • GitHub
