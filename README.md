@@ -31,7 +31,7 @@ Projeto documentado com transformação de dados em SSIS, carga no SQL Server e 
 
 🔗 [Ver repositório](https://github.com/JessCosta137/laboratorio-etl-leads-jc)
 
-### 🦊 Adalip — agente de IA da JC
+### 🦊 Adalip — agente de IA da JC Soluções Digitais
 
 Desenvolvi a identidade e a página de apresentação da Adalip, agente de IA exclusiva da JC Soluções Digitais, representada por uma raposa. O nome homenageia Ada Lovelace.
 
